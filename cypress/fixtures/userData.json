@@ -1,0 +1,20 @@
+{
+  "name": "Mindia",
+  "email": "mindia_test_9911@gmail.com",
+  "password": "Password123!",
+  "day": "15",
+  "month": "May",
+  "year": "1992",
+  "firstName": "Mindia",
+  "lastName": "Bakuridze",
+  "company": "TestCompany",
+  "address1": "Pekini Ave 15",
+  "address2": "Apt 4",
+  "country": "Canada",
+  "state": "Ontario",
+  "city": "Toronto",
+  "zipcode": "M5V 2T6",
+  "mobileNumber": "555123456",
+  "wrongEmail": "wrong_user_999@gmail.com",
+  "wrongPassword": "WrongPassword123!"
+}
